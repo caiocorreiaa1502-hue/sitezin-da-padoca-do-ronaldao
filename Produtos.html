@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Produtos da padoca</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins&display=swap">
+    <style>
+        body {
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(to bottom,  #392620 0%, sienna 40%, saddlebrown 100%);
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: #8B4513;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .produto {
+            background-color: white;
+            width: 250px;
+            margin: 15px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+            text-align: center;
+            padding: 15px;
+        }
+
+        .produto img {
+            width: 100%;
+            height: 160px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .produto h3 {
+            color: #8B4513;
+        }
+
+        .preco {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        button {
+            background-color: #8B4513;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #a0522d;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Produtos da Padoca</h1>
+    <p>Os melhores pães da cidade</p>
+</header>
+
+<div class="container">
+
+    <div class="produto">
+        <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec" alt="Pão francês">
+        <h3>Pão Francês</h3>
+        <p class="preco">R$ 150,00 (unidade)</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="produto">
+        <img src="bolin.jfif" alt="Bolo de chocolate">
+        <h3>Bolo de Chocolate</h3>
+        <p class="preco">R$ 500,00</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="produto">
+        <img src="sonho.jfif" alt="Sonho">
+        <h3>Sonho</h3>
+        <p class="preco">R$ 550,00 (unidade) doce de leite ta caro</p>
+        <button>Comprar</button>
+    </div>
+
+    <div class="produto">
+        <img src="p de quejo.jfif" alt="Café">
+        <h3>pau di quejo</h3>
+        <p class="preco">R$ 200,00 (a grama)</p>
+        <button>Comprar</button>
+    </div>
+
+</div>
+
+</body>
+</html>
